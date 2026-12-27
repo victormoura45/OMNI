@@ -1,12 +1,16 @@
 {
- "versao": 15,
- "nome": "0.4.3",
- "tamanho": 229738834,
- "sha256": "655ab45813d16f9b9435d64b27379947a168a30bf59eaf1c58c25e2c2e88ba3d",
+ "versao": 16,
+ "nome": "0.4.4",
+ "tamanho": 229741298,
+ "sha256": "c8af060be7be774c25b613e8a50f8c5fe0f22f26261ccc34e8cfa33b40248070",
  "de": {
   "ef7aee4711f2e7598ce26920fbc82bec72dd7b8a9d94a42ffa63f898ba9bea8a": {
-   "arquivo": "completa-15-ef7aee47.bin",
-   "bytes": 2382534
+   "arquivo": "completa-16-ef7aee47.bin",
+   "bytes": 2383937
+  },
+  "655ab45813d16f9b9435d64b27379947a168a30bf59eaf1c58c25e2c2e88ba3d": {
+   "arquivo": "completa-16-655ab458.bin",
+   "bytes": 2383215
   }
  }
 }
