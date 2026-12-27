@@ -1,20 +1,24 @@
 {
- "versao": 17,
- "nome": "0.4.5",
- "tamanho": 229741302,
- "sha256": "b9586ffc4f22643f7ed7246ee69c717e7def06d84689d1b7c130d44ca1f26ccd",
+ "versao": 18,
+ "nome": "0.4.6",
+ "tamanho": 229745382,
+ "sha256": "349128720b051a4a03e525633438584350778a8558bd6b8dbaee059ddae80b31",
  "de": {
   "ef7aee4711f2e7598ce26920fbc82bec72dd7b8a9d94a42ffa63f898ba9bea8a": {
-   "arquivo": "completa-17-ef7aee47.bin",
-   "bytes": 2383467
+   "arquivo": "completa-18-ef7aee47.bin",
+   "bytes": 2385982
   },
   "655ab45813d16f9b9435d64b27379947a168a30bf59eaf1c58c25e2c2e88ba3d": {
-   "arquivo": "completa-17-655ab458.bin",
-   "bytes": 2382554
+   "arquivo": "completa-18-655ab458.bin",
+   "bytes": 2385495
   },
   "c8af060be7be774c25b613e8a50f8c5fe0f22f26261ccc34e8cfa33b40248070": {
-   "arquivo": "completa-17-c8af060b.bin",
-   "bytes": 2382563
+   "arquivo": "completa-18-c8af060b.bin",
+   "bytes": 2385504
+  },
+  "b9586ffc4f22643f7ed7246ee69c717e7def06d84689d1b7c130d44ca1f26ccd": {
+   "arquivo": "completa-18-b9586ffc.bin",
+   "bytes": 2385502
   }
  }
 }
